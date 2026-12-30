@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block css_links %}<link rel="stylesheet" href="{% static "myapp_styles/header.css"  %}"/>{% endblock %}
+
+{% block body_block %}
+  {% include "myapp/includes/header.html" %}
+  <main>
+    <section>
+      <h2>Latest Pins</h2>
+
+      {% for pin in pins%}
+      <article>
+        <div>
+          <img src="{{ pin.image_url }}" />
+        </div>
+
+        <div>
+          <a>{{ pin.title }}</a>
+        </div>
+      </article>
+      {% endfor %}
+      
+    </section>
+  </main>
+  
+{% endblock %}

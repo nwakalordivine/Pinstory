@@ -1,0 +1,103 @@
+header {
+  display: flex;
+  background-color: #F1E3C4;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  padding-left: 26px;
+  padding-right: 35px;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+nav {
+  width: 400px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  justify-content: space-between;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+nav li a {
+  text-decoration: none;
+  color: #221704
+
+}
+
+.pinstory-logo {
+  width: 150px; 
+  flex-shrink: 0;
+}
+
+
+.search-div {
+  width: 200px;
+  display: flex;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  margin-right: 20px;
+}
+
+.search-div form {
+  flex: 1;
+  display: flex;
+}
+
+form input {
+  flex: 1;
+  max-width: 150px;
+  min-width: 0px;
+  padding: 16px 10px; 
+  font-size: 20px;
+  border: 1px solid #221704
+}
+
+form input::placeholder
+{
+  font-size: 20px;
+}
+
+
+header:has(input:focus) .search-div {
+  width: 300px;
+}
+
+header:has(input:focus) nav
+{
+  margin-left: 100px;
+}
+
+input:focus {
+  max-width: 250px;
+}
+
+
+.search-button {
+  width: 50px;
+  margin-left: -1px;
+  background-color: #F1E3C4;
+  cursor: pointer;
+  border: 1px solid #221704;
+  transition:   background-color 0.15s;
+}
+
+form button img {
+  width: 80%;
+}
+
+
+.search-button:hover {
+  background-color: #eee3cd;
+}
+
+.search-button:active {
+  background-color: #f0dcb6;
+}

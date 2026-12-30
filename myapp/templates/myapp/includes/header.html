@@ -1,0 +1,21 @@
+{% load static %}
+
+<header>
+  <div class="pinstory-logo">
+    <img src="{% static "global_svgs\pinstory-logo.svg" %}" />
+  </div>
+  <nav>
+    <ul>
+      <li><a href="{% url "home" %}">Home</a></li>
+      <li><a href="#">Favourites</a></li>
+      <li><a href="#">My Profile</a></li>
+    </ul>
+  </nav>
+
+  <div class="search-div">
+    <form>
+      <input name="search" type="text" placeholder="Search" />
+      <button class="search-button" type="submit"><img src="{% static "myapp_svgs/search.svg" %}" /></button>
+    </form> 
+  </div>
+</header>
